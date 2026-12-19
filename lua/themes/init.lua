@@ -16,7 +16,7 @@
 -- "duotone-dark-sea" (local-only)
 -- "darkseav2" (atelierbram/Base2Tone-nvim, base2tone_sea_dark)
 
-local active = "catppuccin"
+local active = "gruvbox-material"
 
 local theme_info = {
 	["gruber-darker"] = { spec = "test.themes_poindres", repo = "blazkowolf/gruber-darker.nvim" },

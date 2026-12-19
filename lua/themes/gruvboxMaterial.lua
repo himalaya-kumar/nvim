@@ -8,10 +8,10 @@ return {
 
 		-- 2. Set the contrast for light mode
 		-- Options: 'hard', 'medium', 'soft'
-		vim.g.gruvbox_material_background = "soft"
+		vim.g.gruvbox_material_background = "medium"
 
 		-- 3. Tell Neovim to use the light palette
-		vim.opt.background = "dark"
+		vim.opt.background = "light"
 
 		-- 4. Apply the colorscheme
 		vim.cmd.colorscheme("gruvbox-material")
